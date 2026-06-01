@@ -1,0 +1,5 @@
+# SQLite WAL/SHM (일시적 파일, 재생성 가능)
+*.db-wal
+*.db-shm
+# 로그 디렉토리
+logs/
